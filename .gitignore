@@ -1,0 +1,12 @@
+# Binários
+matmul-seq
+matmul-mpi
+*.exe
+
+# Logs do cluster
+logs/
+*.out
+*.err
+
+# Go
+/vendor/
